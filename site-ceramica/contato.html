@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | THAMI-CERÂMICAS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="cabecalho">
+    <div class="cabecalho-espaco"></div>
+
+    <div class="logo">
+        <a href="index.html">
+            <img src="IMG/logo-thami-ceramicas-removebg-preview.png" alt="THAMI-CERÂMICAS" class="logo-img">
+        </a>
+    </div>
+
+    <div class="cabecalho-acoes">
+        <button class="icone-botao" title="Telefone" onclick="window.location.href='contato.html'">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+        </button>
+
+        <button class="icone-botao" title="Sobre nós" onclick="window.location.href='sobre.html'">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <line x1="12" y1="16" x2="12" y2="12"/>
+                <line x1="12" y1="8" x2="12.01" y2="8"/>
+            </svg>
+        </button>
+    </div>
+</header>
+
+<nav class="nav-paginas">
+    <a href="index.html">Início</a>
+    <a href="produtos.html">Produtos</a>
+    <a href="sobre.html">Sobre Nós</a>
+    <a href="contato.html" class="ativo">Contato</a>
+</nav>
+
+<section class="hero-pagina">
+    <span class="eyebrow">Fale com a gente</span>
+    <h1>Vamos falar sobre o seu projeto</h1>
+    <p>Dúvidas sobre um produto, um orçamento ou uma peça personalizada — escolha o canal mais fácil pra você.</p>
+</section>
+
+<section class="secao">
+    <div class="contato-grid">
+
+        <div class="contato-info-lista">
+
+            <div class="contato-item">
+                <div class="contato-icone">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                </div>
+                <div>
+                    <h3>Telefone e WhatsApp</h3>
+                    <p>(11) 91718-85319</p>
+                </div>
+            </div>
+
+            <div class="contato-item">
+                <div class="contato-icone">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 4h16v16H4z"/>
+                        <path d="m4 6 8 7 8-7"/>
+                    </svg>
+                </div>
+                <div>
+                    <h3>E-mail</h3>
+                    <p>thami.ceramicas@gmail.com</p>
+                </div>
+            </div>
+
+            <div class="contato-item">
+                <div class="contato-icone">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"/>
+                        <polyline points="12 6 12 12 16 14"/>
+                    </svg>
+                </div>
+                <div>
+                    <h3>Horário de atendimento</h3>
+                    <p>Segunda a sexta, 8h às 18h. Sábados, 8h às 12h.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <form class="formulario" action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value=82f81efe-68ef-44bc-9f6d-df61ed7e0b79>
+            <input type="hidden" name="subject" value="Nova mensagem do site THAMI-CERÂMICAS">
+            <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+
+            <div class="campo">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+            </div>
+
+            <div class="campo">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="voce@email.com" required>
+            </div>
+
+            <div class="campo">
+                <label for="assunto">Assunto</label>
+                <input type="text" id="assunto" name="assunto" placeholder="Ex.: Orçamento para reforma">
+            </div>
+
+            <div class="campo">
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" name="mensagem" placeholder="Conte um pouco sobre o seu projeto" required></textarea>
+            </div>
+
+            <button type="submit" class="botao">Enviar mensagem</button>
+            <p class="aviso-formulario" id="status-formulario"></p>
+        </form>
+
+        <script>
+            const form = document.querySelector('.formulario');
+            const status = document.getElementById('status-formulario');
+
+            form.addEventListener('submit', async (evento) => {
+                evento.preventDefault();
+                status.textContent = 'Enviando...';
+
+                const dados = new FormData(form);
+
+                try {
+                    const resposta = await fetch(form.action, {
+                        method: 'POST',
+                        body: dados,
+                        headers: { 'Accept': 'application/json' }
+                    });
+                    const resultado = await resposta.json();
+
+                    if (resultado.success) {
+                        status.textContent = 'Mensagem enviada! Responderemos em breve.';
+                        form.reset();
+                    } else {
+                        status.textContent = 'Não foi possível enviar. Tente novamente em instantes.';
+                    }
+                } catch (erro) {
+                    status.textContent = 'Erro de conexão. Verifique sua internet e tente novamente.';
+                }
+            });
+        </script>
+
+    </div>
+</section>
+
+<footer class="rodape">
+    <p>&copy; 2026 THAMI-CERÂMICAS. Todos os direitos reservados.</p>
+</footer>
+
+</body>
+
+</html>
